@@ -1,0 +1,250 @@
+/*
+    ESTILO GERAL DA PÁGINA
+
+    Define a fonte principal usada no site e a cor de fundo padrão.
+    Mesmo usando Bootstrap, ainda podemos personalizar a aparência com CSS próprio.
+*/
+body{
+    font-family: 'Open Sans', sans-serif;
+    background-color: #fff5e7;
+}
+
+h1, h2, h3, h4, h5{
+    font-family: 'Playfair Display', serif;
+}
+
+header{
+    background-color: #0e0d0d; 
+}
+
+/*
+    COMPORTAMENTO DE ROLAGEM SUAVE
+
+    Faz a navegação ficar mais agradável quando houver links internos.
+    Neste projeto, a regra é mantida como boa prática, mesmo com páginas separadas.
+*/
+html{
+    scroll-behavior: smooth;
+}
+
+/*
+    AJUSTE DA IMAGEM PRINCIPAL
+
+    hero-image é uma classe específica da página inicial.
+    img também foi incluída para garantir comportamento semelhante caso outras imagens sejam usadas.
+
+    max-height limita a altura máxima.
+    object-fit: cover ajuda a imagem a preencher bem a área sem distorcer excessivamente.
+*/
+.hero-image,
+img{
+    max-height: 420px;
+    object-fit: cover;
+}
+
+
+/*
+    COR DOS TÍTULOS H2 DENTRO DO MAIN
+
+    Mantém boa legibilidade para os títulos das seções principais.
+*/
+main h2{
+    color: #212529;
+}
+
+/*
+    ESTILO DO TEXTO INTRODUTÓRIO
+
+    Limita a largura do parágrafo para melhorar leitura em telas grandes.
+    margin-left e margin-right automáticos centralizam o bloco.
+*/
+.intro-text{
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*
+    ESTILO PADRÃO DOS CARDS
+
+    transition deixa os efeitos mais suaves.
+    border-radius arredonda os cantos.
+*/
+.card{
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 12px;
+}
+
+/*
+    EFEITO QUANDO O MOUSE PASSA SOBRE O CARD
+
+    O card sobe levemente e recebe uma sombra mais forte.
+    Isso dá sensação de destaque visual.
+*/
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+/*
+    PERSONALIZAÇÃO DO BOTÃO PRINCIPAL
+
+    Mesmo usando a classe btn-primary do Bootstrap,
+    podemos reforçar a aparência com:
+    - padding
+    - peso da fonte
+    - borda arredondada
+    - transição para hover
+*/
+
+.btn-primary{
+    padding: 12px 24px;
+    font-weight: bold;
+    border-radius: 30px;
+    background-color: #d62828;
+    border: none;
+    transition: transform 0.3s ease;
+}
+
+/*
+    HOVER DO BOTÃO PRINCIPAL
+
+    Aumenta levemente o botão ao passar o mouse.
+*/
+.btn-primary:hover{
+    background-color: #0e0d0c;
+    transform: scale(1.03);
+}
+
+.btn-outline-dark{
+    border-radius: 30px;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*
+    COMPLEMENTO PARA BLOCOS COM FUNDO CLARO
+
+    A classe bg-light vem do Bootstrap.
+    Aqui adicionamos uma borda suave para melhorar a separação visual.
+*/
+.bg-light{
+    border: 1px solid #dee2e6;
+}
+
+/*
+    AJUSTE DOS PARÁGRAFOS INTERNOS DOS CARDS
+
+    Ajuda a manter espaçamento confortável entre blocos de texto.
+*/
+.card-text{
+    margin-bottom: 0.75rem;
+}
+
+/*
+    ESTILO DA LISTA SIMPLES DA PÁGINA DE SERVIÇOS
+
+    max-width limita a largura da lista.
+    margin: 0 auto centraliza o bloco.
+*/
+.simple-list{
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/*
+    ESPAÇAMENTO ENTRE ITENS DA LISTA
+*/
+.simple-list li{
+    margin-bottom: 0.5rem;
+}
+
+/*
+    AJUSTES DOS LINKS DO MENU
+
+    Cria melhor área de clique e arredondamento nos links da navbar.
+*/
+.navbar .nav-link{
+    border-radius: 8px;
+    padding: 0.45rem 0.9rem;
+}
+
+.imagem-sobre {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* Quando a tela for menor (celular/tablet) */
+@media (max-width: 768px) {
+    .imagem-sobre {
+        height: 300px;
+    }
+}
+
+/* Cards de feedback */
+.feedback-card {
+    border-radius: 12px;
+    background-color: #ffffff;
+}
+
+/* Estilo das estrelas */
+.stars {
+    color: #ffc107; /* amarelo */
+    font-size: 1.2rem;
+}
+
+/* estrelas vazias */
+.stars:contains("☆") {
+    color: #ccc;
+}
+
+/* Sistema de estrelas */
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* esconde os inputs */
+.rating input {
+    display: none;
+}
+
+/* estrelas padrão */
+.rating label {
+    font-size: 2rem;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+/* hover (quando passa o mouse) */
+.rating label:hover,
+.rating label:hover ~ label {
+    color: #ffc107;
+}
+
+/* quando selecionado */
+.rating input:checked ~ label {
+    color: #ffc107;
+}
+
+.equipe-img {
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/*
+    DESTAQUE DO LINK ATIVO E HOVER NO MENU
+
+    nav-link.active destaca a página atual.
+    nav-link:hover melhora a resposta visual ao passar o mouse.
+*/
+.navbar .nav-link.active,
+.navbar .nav-link:hover{
+    background-color: rgba(255, 255, 255, 0.12);
+}

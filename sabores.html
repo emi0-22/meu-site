@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Configuração de caracteres para exibir corretamente acentos -->
+    <meta charset="UTF-8">
+
+    <!-- Ajuste de responsividade para dispositivos móveis -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título da aba do navegador para a página de serviços -->
+    <title>Foro D'oro - Sabores</title>
+
+    <!-- Bootstrap: biblioteca de estilos e componentes prontos -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS próprio do projeto -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho com identidade visual da empresa -->
+    <header class="text-white py-4">
+        <div class="container">
+            <h1 class="text-center">Pizzaria Forno D'oro</h1>
+            <p class="text-center mb-0">Sabores que conquistam a cada pedaço</p>
+
+            <!-- Menu repetido para manter navegação consistente entre as páginas -->
+            <nav class="navbar navbar-expand-md navbar-dark mt-3" aria-label="Menu principal">
+                <div class="container-fluid justify-content-center">
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menuPrincipal"
+                        aria-controls="menuPrincipal"
+                        aria-expanded="false"
+                        aria-label="Alternar navegação"
+                    >
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                        <ul class="navbar-nav gap-md-2 text-center">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="sabores.html">Sabores</a></li>
+                            <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+                            <li class="nav-item"><a class="nav-link" href="avaliacao.html">Avaliação</a></li>
+                            <li class="nav-item"><a class="nav-link" href="equipe.html">Equipe</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <!-- Introdução da página de serviços -->
+        <section class="container text-center mb-5">
+            <h2 class="mb-3">Nossos sabores</h2>
+            <p class="intro-text mx-auto">
+                Os sabores mais pedidos refletem as preferências dos nossos clientes e são a escolha perfeita para quem quer acertar no pedido. Confira abaixo as opções favoritas, 
+                que combinam ingredientes de qualidade e muito sabor em cada fatia.
+            </p>
+        </section>
+
+        <!--
+            Grade de serviços
+            row cria a linha do grid
+            g-4 define o espaçamento entre as colunas
+        -->
+        <section class="container">
+            <div class="row g-4">
+                <!-- Serviço 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="frango.jpg" class="card-img-top" alt="Pizza de frango com catupiry">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Frango com catupiry</h3>
+                            <p class="card-text">
+                                A pizza de frango com catupiry é cremosa e muito saborosa, combinando frango desfiado temperado com o toque suave e irresistível do catupiry derretido.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="nordestina.png" class="card-img-top" alt="Pizza Nordestina">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Nordestina</h3>
+                            <p class="card-text">
+                                A pizza nordestina traz sabores típicos do Nordeste, como carne de sol, queijo coalho e ingredientes bem temperados, resultando em uma pizza marcante e 
+                                cheia de personalidade.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="banana.png" class="card-img-top" alt="Pizza de banana nevada">
+                        <div class="card-body">
+                            <h3 class="card-title h5">Banana Nevada</h3>
+                            <p class="card-text">
+                                A pizza de banana nevada é uma opção doce e deliciosa, feita com bananas caramelizadas, cobertas com uma camada generosa de açúcar e finalizada com um 
+                                toque de canela, trazendo um sabor suave e irresistível.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lista simples explicando o fluxo de trabalho -->
+        <section class="container mt-5">
+            <div class="p-4 bg-light rounded shadow-sm">
+                <h2 class="mb-3 text-center">Ingredientes selecionados e qualidade em cada detalhe</h2>
+                <p class="mb-0 text-center">
+                    Trabalhamos com produtos frescos e receitas tradicionais para garantir pizzas saborosas, feitas com cuidado do preparo até a entrega.
+                </p>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="m-0">Projeto desenvolvido em aula - Senac | UC15</p>
+    </footer>
+
+    <!-- Script do Bootstrap para interações do menu responsivo -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
